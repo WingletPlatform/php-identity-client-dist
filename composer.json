@@ -1,0 +1,20 @@
+{
+    "name": "wingletplatform/identity-client",
+    "description": "PHP client for the supported Winglet Identity session and registration operations.",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Eventteri Oy"
+        }
+    ],
+    "require": {
+        "php": "^8.4",
+        "wingletplatform/client": "^0.1"
+    },
+    "autoload": {
+        "psr-4": {
+            "Winglet\\Identity\\Client\\": "src/"
+        }
+    }
+}
